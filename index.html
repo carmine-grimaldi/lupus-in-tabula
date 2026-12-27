@@ -2893,7 +2893,7 @@ function rules(){return h('details',{},h('summary',{},'Come si gioca'),
   h('p',{},'Il vicolo vince se caccia tutti i lupi. I lupi vincono quando sono almeno quanti gli altri.'))}
 function home(){
   const sv=store.get('host'),g=store.get('guest'),fresh=x=>x&&Date.now()-x.at<12*36e5;
-  return[h('div',{cls:'plaque big'},'Lupus in Tabula'),h('p',{style:'text-align:center'},'Lupus sui vostri telefoni, senza narratore. Da 5 a 16 giocatori.'),
+  return[h('div',{cls:'plaque big'},'Lupus in Tabula'),h('p',{style:'text-align:center'},'Sui vostri telefoni, senza narratore. Da 5 a 16 giocatori.'),
     fresh(sv)&&h('div',{cls:'card'},h('h3',{},'Hai una partita in corso'),h('p',{},sv.S.players.map(p=>p.name).join(', ')),btn('Riprendi la partita',()=>resume(sv))),
     fresh(g)&&!fresh(sv)&&h('div',{cls:'card'},h('h3',{},'Eri nella stanza '+g.code),btn('Rientra come '+g.name,()=>{code=g.code;gName=g.name;goGuest()})),
     h('div',{cls:'push stack'},btn('Crea la stanza',()=>{homeAsk='host';draw()},fresh(sv)?'alt':''),btn('Entra con un codice',()=>{code='';mode='join';draw()},'alt'),btn('Un solo telefono che gira',()=>{S=Engine.create('pass');mode='pass';phaseKey='';err='';push()},'alt')),rules()];
