@@ -1,4 +1,4 @@
-# 🌙 Notte nel vicolo
+# Lupus in Tabula
 
 **Lupus sui vostri telefoni, senza narratore.** In un palazzo del vicolo si nascondono dei lupi: di notte colpiscono, di giorno si discute e si vota chi cacciare. Uno crea la stanza, gli altri inquadrano il QR e si gioca.
 
