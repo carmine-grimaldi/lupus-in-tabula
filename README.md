@@ -2,7 +2,7 @@
 
 **Sui vostri telefoni, senza narratore.** In un palazzo del vicolo si nascondono dei lupi: di notte colpiscono, di giorno si discute e si vota chi cacciare. Uno crea la stanza, gli altri inquadrano il QR e si gioca.
 
-### ▶️ [Gioca ora](https://TUONOME.github.io/vicolo/)
+### ▶️ [Gioca ora](https://carmine-grimaldi.github.io/lupus-in-tabula/)
 
 ![I volti dei giocatori, i fantasmi e le quattro carte dei ruoli](personaggi.png)
 
