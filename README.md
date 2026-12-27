@@ -8,6 +8,7 @@
 
 - **Da 5 a 16 giocatori**, meglio da 6 in su
 - **Niente da installare**: basta il browser del telefono
+- **In italiano o in inglese**: ognuno sceglie la lingua sul proprio telefono, anche nella stessa partita
 - **Giocano tutti**: a fare il narratore ci pensano i telefoni
 
 ## Come si inizia
